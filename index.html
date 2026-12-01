@@ -1,8 +1,76 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pig Roll</title>
-<style>body{font:16px/1.6 system-ui,sans-serif;max-width:40em;margin:2em auto;padding:0 1em}</style>
-<h1>Pig Roll</h1>
-<p>A one-tap game by Pigzields: roll the pig, turn at the right moment and collect apples across six worlds.</p>
-<p>Progress can be saved with Game Center or Google Play Games.</p>
-<p><a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:pigzieldsorg@gmail.com">pigzieldsorg@gmail.com</a></p>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pig Roll: a one-tap game by Pigzields</title>
+<meta name="description" content="Roll the pig, turn at the right moment and collect apples across six worlds.">
+<link rel="icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pigzields.github.io/">
+<meta property="og:title" content="Pig Roll: one tap, six worlds">
+<meta property="og:description" content="Roll the pig, turn at the right moment and collect apples across six worlds.">
+<meta property="og:image" content="https://pigzields.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;background:#1c1234 linear-gradient(#4a3388,#1c1234 900px) no-repeat}
+main,footer{max-width:1040px;margin:auto;padding:0 20px}
+header{text-align:center;padding:64px 0 40px}
+header img{width:128px;height:128px;border-radius:28px;box-shadow:0 16px 40px #0006}
+h1{font-size:clamp(52px,11vw,104px);line-height:1;margin-top:24px;font-weight:900;letter-spacing:-.02em}
+.tag{color:#ffd23f;font-size:clamp(22px,4vw,32px);font-weight:800;margin-top:8px}
+header p:not(.tag):not(.soon):not(.meta){max-width:32em;margin:16px auto 0;color:#e9e2ff}
+.soon{display:inline-block;margin-top:24px;background:#ff7eb6;border-bottom:5px solid #c4528a;border-radius:40px;padding:10px 26px;font-weight:800;color:#2a1038}
+header .meta{margin-top:12px;font-size:15px;color:#c9bfe8}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 0 24px}
+.shots img{width:min(240px,68vw);height:auto;border-radius:22px;scroll-snap-align:center;flex:none;box-shadow:0 12px 30px #0005}
+@media (min-width:820px){.shots{display:grid;grid-template-columns:repeat(3,240px);justify-content:center;overflow:visible}.shots img{width:240px}}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));padding:32px 0}
+.cards div{background:#ffffff12;border:1px solid #ffffff1f;border-radius:20px;padding:22px}
+h2{font-size:20px;color:#ffd23f;font-weight:800;margin-bottom:6px}
+.cards p{color:#e9e2ff;font-size:16px}
+footer{text-align:center;border-top:1px solid #ffffff22;padding-top:28px;padding-bottom:40px;color:#c9bfe8;font-size:15px}
+.help{max-width:720px;margin:0 auto;padding:8px 0 40px}
+.help>h2{font-size:28px;text-align:center;margin-bottom:16px}
+details{background:#ffffff12;border:1px solid #ffffff1f;border-radius:16px;padding:14px 20px;margin-top:10px}
+summary{font-weight:800;cursor:pointer}
+details p{color:#e9e2ff;margin-top:8px;font-size:16px}
+a{color:#fff;font-weight:700}
+</style>
+<main>
+  <header>
+    <img src="img/icon.png" alt="Pig Roll icon: a pink pig on a floating patch of grass" width="128" height="128">
+    <h1>PIG ROLL</h1>
+    <p class="tag">One tap. Six worlds.</p>
+    <p>Roll a pig along winding sky paths. Tap to turn at every corner, grab apples and keep rolling as the speed climbs.</p>
+    <p class="soon">Coming soon to iPhone and Android</p>
+    <p class="meta">Free, with ads · Ages 13+</p>
+  </header>
+  <section class="shots" aria-label="Screenshots">
+    <img src="img/1-one-tap.jpg" alt="One tap, endless fun: the pig on a meadow path" loading="lazy" width="480">
+    <img src="img/2-stampede.jpg" alt="Meadow: a sheep stampede" loading="lazy" width="480">
+    <img src="img/3-blizzard.jpg" alt="Snow: a blizzard" loading="lazy" width="480">
+    <img src="img/4-eruption.jpg" alt="Lava: an eruption" loading="lazy" width="480">
+    <img src="img/5-meteors.jpg" alt="Space: a meteor shower" loading="lazy" width="480">
+    <img src="img/8-skins.jpg" alt="Pig skins to collect" loading="lazy" width="480">
+  </section>
+  <section class="cards">
+    <div><h2>1,000 levels</h2><p>Earn up to three stars on each, and go flawless for green ones.</p></div>
+    <div><h2>Six worlds</h2><p>Meadow, Desert, Snow, City, Space and Lava, each with its own surprise.</p></div>
+    <div><h2>Daily run</h2><p>A new path every day, the same for everyone. See where you rank.</p></div>
+    <div><h2>Keep your progress</h2><p>Optionally save it with Game Center or Google Play Games. <a href="privacy.html#cloud-save">Learn what is saved</a></p></div>
+  </section>
+  <section class="help" id="support">
+    <h2>Help</h2>
+    <details><summary>How do I get my progress back?</summary><p>If you saved it before, sign in with the same account: tap "Save your progress" on the title screen, or Settings &gt; Sign in. Game Center progress comes back on iPhone and Play Games progress on Android; it does not move between the two.</p></details>
+    <details><summary>How do I change my leaderboard name?</summary><p>Settings &gt; Name. Use 3 to 12 letters or numbers, and please not your real name. You can change it once a week.</p></details>
+    <details><summary>How do I change my ad choices?</summary><p>Where the law requires a choice, open the pause menu during a run and tap Privacy. You can also reset your advertising ID in your phone's settings.</p></details>
+    <details><summary>How do I delete my data?</summary><p>In the game: Settings &gt; Delete my online data. Without the game, see <a href="privacy.html#delete">Delete your data</a>.</p></details>
+    <details><summary>Something else?</summary><p>Write to <a href="mailto:pigzieldsorg@gmail.com">pigzieldsorg@gmail.com</a>.</p></details>
+  </section>
+</main>
+<footer>
+  <p>Pig Roll is made by Pigzields.</p>
+  <p><a href="privacy.html">Privacy policy</a> · <a href="privacy.html#delete">Delete your data</a> · <a href="mailto:pigzieldsorg@gmail.com">pigzieldsorg@gmail.com</a></p>
+</footer>
 </html>
